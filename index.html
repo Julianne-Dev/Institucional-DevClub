@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevClub</title>
+    <link rel="icon" href="./assets/logo devclub.jpg" type="image/jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+ 
+<body>
+ 
+    <header>
+        <div class="particle-field" id="particleField"></div>
+        <div class="wrap">
+            <img src="./assets/logo devclub.jpg" alt="logo-devclub" class="logo">
+ 
+            <nav>
+                <div class="nav-links">
+                    <a href="#formacoes">Formações</a>
+                    <a href="#faculdade">Faculdade</a>
+                </div>
+                <div class="nav-right">
+                    <a href="#" class="link-ghost" style="display:flex;align-items:center;gap:6px;">
+                        <svg class="icon-user" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="8" r="4" fill="var(--green)" />
+                            <path d="M4 20c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="var(--green)" stroke-width="2"
+                                stroke-linecap="round" fill="none" />
+                        </svg>
+                        Área do Aluno
+                    </a>
+                    <a href="#cta" class="btn btn-primary">Quero ser aluno</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+ 
+    <section class="hero">
+        <div class="wrap">
+            <div class="hero-top reveal">
+                <div class="eyebrow" style="justify-content:center;"> // sem faculdade, sem experiência, sem desculpa
+                </div>
+                <h1>Sua vida tem um <em>bug</em>.<br>A gente corrige o <em>código</em>.</h1>
+                <p class="lead">O DevClub já tirou mais de 12 mil pessoas do zero absoluto e colocou elas programando em
+                    empresas como Santander, BTG Pactual e Spotify. Sem enrolação — só prática, mentoria e um caminho
+                    até a contratação.</p>
+                <div class="hero-ctas">
+                    <a href="#cta" class="btn btn-primary">Quero ser aluno →</a>
+                    <a href="#formacoes" class="btn btn-outline">Ver formações</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hstat"><b>12mil+</b><span>alunos formados</span></div>
+                    <div class="hstat"><b>6 meses</b><span>até a primeira vaga</span></div>
+                    <div class="hstat"><b>0</b><span>diplomas exigidos</span></div>
+                </div>
+            </div>
+ 
+            <div class="terminal reveal hero-visual" id="terminal">
+                <div class="term-top">
+                    <div class="term-dot" style="background:#f66d94"></div>
+                    <div class="term-dot" style="background:#a74bb9"></div>
+                    <div class="term-dot" style="background:#275999"></div>
+                    <span class="filename">transformacao.sh</span>
+                </div>
+                <div class="term-body" id="termBody"></div>
+            </div>
+ 
+            <div class="hero-empresas reveal" id="empresas">
+                <p class="empresas-label">// nossos alunos são contratados por empresas como</p>
+                <div class="logo-wall">
+                    <div class="logo-pill">Santander</div>
+                    <div class="logo-pill">BTG Pactual</div>
+                    <div class="logo-pill">Spotify</div>
+                    <div class="logo-pill">TOTVS</div>
+                    <div class="logo-pill">Stone</div>
+                    <div class="logo-pill">Toro Investimentos</div>
+                    <div class="logo-pill">U.S. Air Force</div>
+                    <div class="logo-pill">Bradesco</div>
+                    <div class="logo-pill">IBM</div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <hr class="divider">
+ 
+    <section id="quem-somos">
+        <div class="wrap">
+            <div class="quem-grid">
+                <div class="reveal">
+                    <div class="eyebrow">// quem somos</div>
+                    <h2 style="font-size:34px;margin-bottom:22px;">Uma escola fundada por quem trocou o alicate pelo
+                        teclado.</h2>
+                    <p>O DevClub nasceu da história de <strong>Rodolfo Mori</strong>: eletricista, sem faculdade, que
+                        estudou programação sozinho durante uma crise pessoal e conseguiu sua primeira vaga como dev em
+                        6 meses. Hoje ele lidera a maior escola de formação em programação do Brasil.</p>
+                    <p>A missão é simples de dizer e difícil de fazer: <strong>democratizar o acesso à carreira de
+                            tecnologia</strong>, com trilhas práticas, mentoria de verdade e alunos preparados pro que o
+                        mercado cobra — não pro que parece bonito num certificado.</p>
+                    <div class="quote-block">"Você não precisa de diploma pra conseguir um emprego como programador.
+                        Precisa de repertório, prática e alguém que te mostre o caminho."</div>
+                </div>
+                <div class="stat-cards reveal">
+                    <div class="stat-card"><b>12k+</b><span>alunos ativos e formados na comunidade</span></div>
+                    <div class="stat-card"><b>6</b><span>trilhas completas: front, back, full stack, mobile, dados e
+                            mais</span></div>
+                    <div class="stat-card"><b>100%</b><span>conteúdo prático, com projetos reais no portfólio</span>
+                    </div>
+                    <div class="stat-card"><b>2020</b><span>ano em que o DevClub começou a mudar carreiras</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <section id="formacoes">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div class="eyebrow"> formações</div>
+                <h2>Escolha a trilha. O resto é prática.</h2>
+                <p>Cada formação é desenhada em cima do que as empresas realmente pedem em entrevista — não em cima do
+                    que parece interessante ensinar.</p>
+            </div>
+            <div class="track-grid reveal">
+                <div class="track-card">
+                    <span class="track-tag">01 · web</span>
+                    <h3>Front-end</h3>
+                    <p>Interfaces reais, responsivas e rápidas, do zero até um portfólio pronto pra entrevista.</p>
+                    <div class="track-stack"><span class="chip">HTML</span><span class="chip">CSS</span><span
+                            class="chip">JavaScript</span><span class="chip">React</span></div>
+                </div>
+                <div class="track-card">
+                    <span class="track-tag">02 · servidor</span>
+                    <h3>Back-end</h3>
+                    <p>APIs, bancos de dados e a lógica que sustenta qualquer produto por trás da tela.</p>
+                    <div class="track-stack"><span class="chip">Node.js</span><span class="chip">TypeScript</span><span
+                            class="chip">SQL</span><span class="chip">Docker</span></div>
+                </div>
+                <div class="track-card">
+                    <span class="track-tag">03 · ponta a ponta</span>
+                    <h3>Full Stack</h3>
+                    <p>Front e back juntos: quem entende o sistema inteiro é quem resolve o problema inteiro.</p>
+                    <div class="track-stack"><span class="chip">React</span><span class="chip">Node.js</span><span
+                            class="chip">TypeScript</span></div>
+                </div>
+                <div class="track-card">
+                    <span class="track-tag">04 · mobile</span>
+                    <h3>Mobile</h3>
+                    <p>Apps nativos e multiplataforma, do primeiro componente até a publicação na loja.</p>
+                    <div class="track-stack"><span class="chip">React Native</span><span class="chip">TypeScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <section id="alunos">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div class="eyebrow">// nossos alunos</div>
+                <h2>Histórias que começaram do zero.</h2>
+                <p>Modelo de depoimento — troque pelos relatos e fotos reais dos alunos antes de publicar.</p>
+            </div>
+            <div class="testi-grid reveal">
+                <div class="testi-card">
+                    <p class="testi-quote">"Eu tinha muito medo de mudar de área depois dos 30 anos, mas a metodologia
+                        prática facilitou demais a jornada. Em menos de 4 meses de curso, estruturei meu portfólio do
+                        zero e consegui minha primeira contratação na área tech."<br>
+                        🎯 Resultado: Migração de carreira completa e contratação em 4 meses.</p>
+                    <div class="testi-who">
+                        <div class="avatar" style="background:var(--green)">MS</div>
+                        <div><b>Mariana Silva — Ex-atendente, hoje UX Designer Junior</b><span>Front-end · turma
+                                2024</span></div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <p class="testi-quote">"O grande diferencial foram os projetos reais. Não fiquei só na teoria:
+                        construí aplicações completas durante as aulas. Apresentei esses projetos na minha avaliação
+                        anual e fui promovido a pleno, com um aumento salarial de 35%." <br>
+                        🎯 Resultado: Promoção de cargo e +35% de aumento de salário.</p>
+                    <div class="testi-who">
+                        <div class="avatar" style="background:var(--coral)">LM</div>
+                        <div><b>Lucas Mendes — Desenvolvedor Front-end</b><span> Front-end · turma 2022</span></div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <p class="testi-quote">"Implementei as ferramentas e metodologias do curso diretamente na rotina da
+                        minha equipe. Conseguimos reduzir o tempo de entrega dos projetos em 40% e eliminar retrabalhos
+                        diários." <br>
+                        🎯 Resultado: Redução de 40% no tempo de entrega de demandas.</p>
+                    <div class="testi-who">
+                        <div class="avatar" style="background:var(--green)">TM</div>
+                        <div><b>Tiago Mendes — Analista de Processos</b><span>Back-end · turma 2023</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <section id="tutores">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div class="eyebrow">// quem ensina</div>
+                <h2>Tutores que trabalham no mercado, não só falam sobre ele.</h2>
+                <p>Com uma didática direto ao ponto e bagagem prática de mercado, os mentores do DevClub transformam
+                    conceitos complexos em passos simples, guiando cada aluno exatamente pelo caminho que as empresas
+                    procuram.</p>
+            </div>
+            <div class="tutor-grid reveal">
+                <div class="tutor-card">
+                    <img src="./assets/WhatsApp Image 2026-07-22 at 20.26.13.jpeg" alt="Rodolfo Mori" class="tutor-photo">
+                    <h3>Rodolfo Mori</h3>
+                    <span>Fundador · Full Stack - Sênior</span>
+                </div>
+ 
+                <div class="tutor-card">
+                    <img src="./assets/WhatsApp Image 2026-07-22 at 20.22.32.jpeg" alt="Fernanda Costa" class="tutor-photo">
+                    <h3>Guilherme Soares</h3>
+                    <span>Diretor de Tecnologia</span>
+                </div>
+ 
+                <div class="tutor-card">
+                    <img src="./assets/WhatsApp Image 2026-07-22 at 20.27.09.jpeg" alt="Guilherme Soares" class="tutor-photo">
+                    <h3>Fernanda Costa </h3>
+                    <span>Especialista em transição de carreira</span>
+                </div>
+ 
+            </div>
+        </div>
+    </section>
+ 
+    <section class="cta-final" id="cta">
+        <div class="wrap">
+            <div class="reveal">
+                <div class="eyebrow" style="justify-content:center;">// próximo passo</div>
+                <h2>O código que vai mudar sua carreira ainda não foi escrito.</h2>
+                <p>Comece do zero, com quem já colocou milhares de pessoas no mercado de tecnologia.</p>
+                <a href="#" class="btn btn-primary">Quero ser aluno →</a>
+            </div>
+        </div>
+    </section>
+ 
+    <footer>
+        <div class="wrap foot-grid">
+            <div class="logo" style="font-size:17px;">Dev<span>Club</span></div>
+            <div class="foot-links">
+                <a href="#formacoes">Formações</a>
+                <a href="#empresas">Empresas parceiras</a>
+                <a href="#tutores">Tutores</a>
+                <a href="#">Área do Aluno</a>
+            </div>
+            <div class="foot-note">*prazo médio informado por alunos formados, não é garantia de contratação.</div>
+        </div>
+    </footer>
+ 
+    <script src="script.js"></script>
+ 
+</body>
+ 
+</html>
+ 
+
+
+
+
+
+
