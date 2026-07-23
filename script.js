@@ -5,14 +5,14 @@
 
     let width, height;
     let points = [];
-    let dots = [];   // elementos <div class="particle"> na tela, um por ponto
-    let links = [];  // elementos <div class="link">, um pra cada PAR de pontos
+    let dots = [];   
+    let links = [];  
     const mouse = { x: -9999, y: -9999 };
 
     function resize() {
       width = header.clientWidth;
       height = header.clientHeight;
-      build(); // recria tudo do zero quando a tela muda de tamanho
+      build(); 
     }
 
     function build() {
@@ -20,17 +20,17 @@
       dots = [];
       links = [];
 
-      // 1 partícula a cada ~9000px² de header, com teto pra não pesar o DOM
+    
       const count = Math.max(14, Math.min(28, Math.floor((width * height) / 9000)));
 
       points = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.25, // velocidade horizontal bem lenta
+        vx: (Math.random() - 0.5) * 0.25, 
         vy: (Math.random() - 0.5) * 0.25,
       }));
 
-      // cria um <div class="particle"> real pra cada ponto
+      
       points.forEach(() => {
         const dot = document.createElement('div');
         dot.className = 'particle';
@@ -38,9 +38,7 @@
         dots.push(dot);
       });
 
-      // pré-cria UMA linha pra cada par possível de pontos (i < j).
-      // Reaproveitar os mesmos elementos a cada frame é bem mais leve
-      // do que criar/destruir divs 60x por segundo.
+      
       for (let i = 0; i < points.length; i++) {
         for (let j = i + 1; j < points.length; j++) {
           const link = document.createElement('div');
@@ -52,14 +50,14 @@
     }
 
     function step() {
-      // 1) move cada ponto e faz ele "quicar" nas bordas do header
+      
       for (const p of points) {
         p.x += p.vx;
         p.y += p.vy;
         if (p.x < 0 || p.x > width) p.vx *= -1;
         if (p.y < 0 || p.y > height) p.vy *= -1;
 
-        // leve atração na direção do mouse quando ele está perto
+        
         const dx = mouse.x - p.x, dy = mouse.y - p.y;
         if (Math.hypot(dx, dy) < 140) {
           p.x += dx * 0.0025;
@@ -67,7 +65,6 @@
         }
       }
 
-      // 2) reposiciona cada <div class="particle"> com CSS transform
       points.forEach((p, idx) => {
         const dot = dots[idx];
         const distMouse = Math.hypot(mouse.x - p.x, mouse.y - p.y);
@@ -75,7 +72,7 @@
         dot.classList.toggle('near', distMouse < 140);
       });
 
-      // 3) atualiza cada linha: comprimento = distância, ângulo = rotação
+    
       for (const link of links) {
         const a = points[link.i], b = points[link.j];
         const dx = b.x - a.x, dy = b.y - a.y;
@@ -87,7 +84,7 @@
           link.el.style.transform = `translate(${a.x}px, ${a.y}px) rotate(${angle}deg)`;
           link.el.style.opacity = (1 - dist / 120) * 0.5;
         } else {
-          link.el.style.opacity = 0; // longe demais: linha fica invisível
+          link.el.style.opacity = 0; 
         }
       }
 
@@ -108,13 +105,13 @@
     resize();
 
     if (reduceMotion) {
-      step(); // posiciona tudo uma vez e para (respeita a preferência do usuário)
+      step(); 
     } else {
       requestAnimationFrame(step);
     }
   })();
 
-// terminal typing sequence
+
 const lines = [
   { type: 'cmd', text: 'whoami' },
   { type: 'out', text: 'eletricista, sem faculdade, sem tempo sobrando' },
@@ -173,7 +170,7 @@ function nextLine() {
 }
 nextLine();
 
-// scroll reveal
+
 const io = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); } });
 }, { threshold: 0.15 });
